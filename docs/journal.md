@@ -41,3 +41,10 @@ Mode d'emploi (à garder en tête du fichier) :
 - **Fait :** socle installé dans GitHub Codespaces (kind, registry, SeaweedFS, MLflow, DVC).
 - **Bloqué / appris :** trois correctifs (SeaweedFS : enableServiceLinks et volume.max ; Makefile : pkill de `make pf`). Smoke test repris de la correction m0.
 - **Prochaine étape :** Lab 1.
+
+## S2 — 2026-12-22 — Lab 1 : versioning
+
+- **Pilote :** @Ghalia789
+- **Fait :** Pipeline DVC, 22 MLflow grid runs, `@champion` v3, Feast offline/online; used `upstream/solution/m1` (commit `7a442ae`).
+- **Bloqué / appris :** MLflow’s presigned downloads targeted cluster-only S3; `MLFLOW_ENABLE_PROXY_MULTIPART_DOWNLOAD=false` forced proxy downloads.
+- **Prochaine étape :** `make check-m1`, finish reproducibility, open the PR.
