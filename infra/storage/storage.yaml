@@ -78,6 +78,7 @@ spec:
       labels:
         app: seaweedfs
     spec:
+      enableServiceLinks: false
       securityContext:
         runAsNonRoot: true
         runAsUser: 1000
@@ -91,6 +92,7 @@ spec:
           args:
             - server
             - -dir=/data
+            - -volume.max=50
             - -filer
             - -s3
             - -s3.config=/etc/seaweedfs/s3.json

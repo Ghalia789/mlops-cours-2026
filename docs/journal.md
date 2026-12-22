@@ -35,3 +35,9 @@ Mode d'emploi (à garder en tête du fichier) :
 - **Prochaine étape :**
 
 -->
+
+## S1 — 2026-12-22 — Lab 0 : setup
+
+- **Fait :** socle installé dans GitHub Codespaces (kind, registry, SeaweedFS, MLflow, DVC).
+- **Bloqué / appris :** trois correctifs (SeaweedFS : enableServiceLinks et volume.max ; Makefile : pkill de `make pf`). Smoke test repris de la correction m0.
+- **Prochaine étape :** Lab 1.
