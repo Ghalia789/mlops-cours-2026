@@ -48,3 +48,10 @@ Mode d'emploi (à garder en tête du fichier) :
 - **Fait :** Pipeline DVC, 22 MLflow grid runs, `@champion` v3, Feast offline/online; used `upstream/solution/m1` (commit `7a442ae`).
 - **Bloqué / appris :** MLflow’s presigned downloads targeted cluster-only S3; `MLFLOW_ENABLE_PROXY_MULTIPART_DOWNLOAD=false` forced proxy downloads.
 - **Prochaine étape :** `make check-m1`, finish reproducibility, open the PR.
+
+## S3 — 2026-12-24 — Restauration Codespaces et cluster à un nœud
+
+- **Pilote :** @Ghalia789
+- **Fait :** Cluster kind recréé avec un seul nœud pour réduire l'usage disque ; sauvegarde MLflow restaurée, `dvc push` a envoyé 10 fichiers, champion vérifié en version 3 et 12 Go libres.
+- **Bloqué / appris :** La base SQLite MLflow et les artefacts S3 ont été sauvegardés avant la recréation ; garder `~/backup` jusqu'à validation complète.
+- **Prochaine étape :** Continuer le Lab 2 ; ajouter des workers si un lab en a besoin.

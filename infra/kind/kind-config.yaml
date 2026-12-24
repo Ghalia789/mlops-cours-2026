@@ -1,6 +1,7 @@
 # kind-config.yaml — cluster unique du cours (créé au Lab 0, conservé jusqu'au mini-projet).
-# 1 control-plane + 2 workers. Ne PAS recréer le cluster dans les labs suivants :
-# le stockage S3 (SeaweedFS) et MLflow y vivent.
+# Configuration Codespaces à un seul nœud, choisie pour réduire l'usage disque.
+# Le cluster contient SeaweedFS et MLflow : les sauvegarder avant toute recréation.
+# Les labs nécessitant plusieurs nœuds peuvent demander des workers supplémentaires.
 kind: Cluster
 apiVersion: kind.x-k8s.io/v1alpha4
 name: mlops-lab
@@ -22,5 +23,3 @@ nodes:
       - containerPort: 30080    # NodePort Kourier / KServe (Lab 5)
         hostPort: 30080
         protocol: TCP
-  - role: worker
-  - role: worker
